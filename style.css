@@ -262,6 +262,7 @@
 .icon-linkedin:hover .icon-svg  { fill: #0ff;    filter: drop-shadow(0 0 6px #0ff); }
 .icon-facebook:hover .icon-svg  { fill: #4da8ff; filter: drop-shadow(0 0 6px #4da8ff); }
 .icon-instagram:hover .icon-svg { fill: #e1306c; filter: drop-shadow(0 0 6px #e1306c); }
+.icon-email:hover .icon-svg     { fill: #ffcc00; filter: drop-shadow(0 0 6px #ffcc00); }
 
 .icon-link.pulse .icon-svg {
   animation: neonPulse 0.9s ease-in-out infinite;
@@ -575,5 +576,42 @@
   to {
       opacity: 1;
       transform: scale(1);
+  }
+}
+
+/* 10. BRACU CALENDAR BUTTON */
+.calendar-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #062444;
+  color: #7dd3fc;
+  border: 1px solid #38bdf8;
+  padding: 6px 12px;
+  border-radius: 4px;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: bold;
+  transition: all 0.2s ease-in-out;
+}
+
+.calendar-btn:hover {
+  background-color: #0284c7;
+  color: #ffffff;
+  border-color: #7dd3fc;
+  transform: translateY(-1px);
+  box-shadow: 0px 0px 8px rgba(56, 189, 248, 0.55);
+}
+
+.calendar-btn:active {
+  transform: translateY(1px) scale(0.95);
+  box-shadow: 0px 0px 4px rgba(56, 189, 248, 0.35);
+}
+
+@media screen and (max-width: 768px) {
+  .calendar-btn {
+      font-size: 0.65rem;
+      padding: 4px 8px;
   }
 }
